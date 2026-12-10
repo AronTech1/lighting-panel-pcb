@@ -367,7 +367,7 @@
 		)
 	)
 	(sheet
-		(at 24.384 20.828)
+		(at 57.912 35.306)
 		(size 78.232 52.324)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -383,7 +383,7 @@
 		)
 		(uuid "000e4468-75ad-462e-a0e7-ffa693c2e4d0")
 		(property "Sheetname" "MCU SECTION"
-			(at 24.384 20.1164 0)
+			(at 57.912 34.5944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -394,7 +394,7 @@
 			)
 		)
 		(property "Sheetfile" "MCU Section.kicad_sch"
-			(at 24.384 73.7366 0)
+			(at 57.912 88.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -413,8 +413,8 @@
 		)
 	)
 	(sheet
-		(at 24.384 87.122)
-		(size 77.978 46.482)
+		(at 57.912 107.696)
+		(size 51.308 40.386)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -429,7 +429,7 @@
 		)
 		(uuid "6f8502a9-381c-498e-8128-c6f2f0d9899b")
 		(property "Sheetname" "LED MATRIX_2"
-			(at 24.384 86.4104 0)
+			(at 57.912 106.9844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -440,7 +440,7 @@
 			)
 		)
 		(property "Sheetfile" "LED MATRIX_2.kicad_sch"
-			(at 24.384 134.1886 0)
+			(at 57.912 148.6666 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -459,7 +459,7 @@
 		)
 	)
 	(sheet
-		(at 112.522 21.082)
+		(at 146.05 35.56)
 		(size 72.39 52.324)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -475,7 +475,7 @@
 		)
 		(uuid "7e1879eb-b022-4546-9628-35bf646566c1")
 		(property "Sheetname" "LED MATRIX"
-			(at 112.522 20.3704 0)
+			(at 146.05 34.8484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -486,7 +486,7 @@
 			)
 		)
 		(property "Sheetfile" "LED MATRIX.kicad_sch"
-			(at 112.522 73.9906 0)
+			(at 146.05 88.4686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -500,6 +500,98 @@
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 178.054 106.934)
+		(size 57.404 43.688)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "91834d73-c614-4a72-bd8e-9b2b79afe58e")
+		(property "Sheetname" "ROTARY ENCODER"
+			(at 178.054 106.2224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Rotary_encoder.kicad_sch"
+			(at 178.054 151.2066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 106.934)
+		(size 56.134 43.688)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f45d1865-c1e7-4601-8514-7d585435243e")
+		(property "Sheetname" "Tactile Switches Sheet"
+			(at 115.57 106.2224 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TACTILE_SWITCH.kicad_sch"
+			(at 115.57 151.2066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31"
+					(page "5")
 				)
 			)
 		)

@@ -5,7 +5,163 @@
 	(uuid "3fa03998-8389-4a02-84f8-b74dd2da9b7a")
 	(paper "A3")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x01"
+		(symbol "C_Small_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_1_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x03"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +172,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +181,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x01"
-				(at 0 -2.54 0)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +213,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,16 +246,27 @@
 					)
 				)
 			)
-			(symbol "Conn_01x01_1_1"
+			(symbol "Conn_01x03_1_1"
 				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -1.27)
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -113,8 +280,19 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -124,6 +302,42 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1642,6 +1856,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VBUS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 159.512 58.928)
@@ -1736,12 +2089,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b4a18f77-5336-4a9a-a9e4-c6ed9a19fb50")
-	)
-	(junction
-		(at 69.85 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c56d3213-a925-4a0e-8e4e-0a78be32dc9e")
 	)
 	(junction
 		(at 69.85 64.77)
@@ -2027,6 +2374,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 177.8) (xy 53.34 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5118e7b7-a5d1-450c-aa96-ab3db4e64225")
+	)
+	(wire
+		(pts
 			(xy 120.65 240.03) (xy 120.65 229.87)
 		)
 		(stroke
@@ -2174,6 +2531,16 @@
 			(type default)
 		)
 		(uuid "7e3b6836-787a-4604-8f84-258a50bdd66e")
+	)
+	(wire
+		(pts
+			(xy 53.34 199.39) (xy 53.34 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81a30dfb-4308-4152-8120-265801fbc4b5")
 	)
 	(wire
 		(pts
@@ -2327,6 +2694,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 96.52) (xy 69.85 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4ecad44-16f6-4763-b532-68912b669898")
+	)
+	(wire
+		(pts
 			(xy 120.65 176.53) (xy 120.65 182.88)
 		)
 		(stroke
@@ -2434,16 +2811,6 @@
 			(type default)
 		)
 		(uuid "ca468a09-bd72-4837-b360-1ea6b9467005")
-	)
-	(wire
-		(pts
-			(xy 69.85 102.87) (xy 69.85 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc16963f-422d-4211-a203-92d9445a91b8")
 	)
 	(wire
 		(pts
@@ -2635,84 +3002,18 @@
 		)
 		(uuid "fbe70784-dbdc-4fec-b707-8a0a596c9901")
 	)
-	(global_label "CS_1"
-		(shape input)
-		(at 392.43 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "032d94f2-f0c3-421d-bea8-a355ec7e6b8a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 392.43 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "SW_6"
 		(shape input)
-		(at 265.43 118.11 180)
+		(at 287.02 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
-		)
-		(uuid "0875edd4-9dd4-40d3-819e-9d1014fc5035")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CS_4"
-		(shape input)
-		(at 240.03 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0a398059-2fcd-4205-8d1a-ffbaa11409fb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 240.03 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_6"
-		(shape input)
-		(at 262.89 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "0ea58752-3369-4c8b-93dc-7f07f74735bc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 262.89 83.82 0)
+			(at 287.02 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2723,18 +3024,18 @@
 			)
 		)
 	)
-	(global_label "SW_1"
+	(global_label "SW_3"
 		(shape input)
-		(at 171.45 104.14 180)
+		(at 215.9 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "17cf9a4b-1660-4cfd-a5db-3256352a0993")
+		(uuid "182bd4ec-5c9e-4d63-ac03-13ba1f68cc5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.45 104.14 0)
+			(at 215.9 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2767,18 +3068,18 @@
 			)
 		)
 	)
-	(global_label "CS_4"
+	(global_label "SW_10"
 		(shape input)
-		(at 345.44 121.92 180)
+		(at 387.35 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "22963372-b58a-4d33-bc29-94ec69ca210b")
+		(uuid "230e56c1-a24b-4ee3-aaca-0d1628b80255")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 345.44 121.92 0)
+			(at 387.35 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2789,40 +3090,18 @@
 			)
 		)
 	)
-	(global_label "CS_4"
+	(global_label "SW_2"
 		(shape input)
-		(at 294.64 118.11 180)
+		(at 190.5 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "23920938-ca1b-4960-bbbe-0640a4015711")
+		(uuid "25ae4cb2-9cf3-4c26-abb6-407e32592d9f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 294.64 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CS_3"
-		(shape input)
-		(at 241.3 102.87 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "25285891-a9ef-474d-afad-b0462aaff512")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.3 102.87 0)
+			(at 190.5 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2835,16 +3114,16 @@
 	)
 	(global_label "SW_1"
 		(shape input)
-		(at 168.91 69.85 180)
+		(at 171.45 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "2d8807a7-58e6-4a8b-b50d-77f043c234c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.91 69.85 0)
+			(at 171.45 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2867,6 +3146,50 @@
 		(uuid "2e81e10d-3630-424d-ba61-9cf6b15ac68c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 146.05 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_2"
+		(shape input)
+		(at 267.97 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2fc9370f-4271-422f-a951-8d7ca8af704c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 267.97 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_3"
+		(shape input)
+		(at 287.02 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3032b17e-2925-4178-9ac6-08618e6cd729")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.02 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2925,38 +3248,16 @@
 	)
 	(global_label "SW_5"
 		(shape input)
-		(at 265.43 102.87 180)
+		(at 267.97 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
-		)
-		(uuid "38b237f3-7ad1-43a7-9d6b-346c57880876")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_5"
-		(shape input)
-		(at 262.89 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "39af5916-51d8-4973-a18d-02c600f06cee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 262.89 68.58 0)
+			(at 267.97 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2991,6 +3292,28 @@
 			)
 		)
 	)
+	(global_label "CS_3"
+		(shape input)
+		(at 339.09 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ecdd622-6bc7-41c0-876d-5117d6c0ae41")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.09 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "IICRST_1"
 		(shape input)
 		(at 82.55 220.98 0)
@@ -3015,40 +3338,18 @@
 			)
 		)
 	)
-	(global_label "SW_7"
+	(global_label "CS_4"
 		(shape input)
-		(at 318.77 104.14 180)
+		(at 320.04 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "48d3a35c-db20-4c78-85f3-35507aab0693")
+		(uuid "48bd56cc-c63e-4b8b-b756-0e2e0c599e13")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_9"
-		(shape input)
-		(at 368.3 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "51b70d59-64ff-472a-bafb-29e0509d4667")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 368.3 69.85 0)
+			(at 320.04 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3129,16 +3430,16 @@
 	)
 	(global_label "SW_10"
 		(shape input)
-		(at 368.3 85.09 180)
+		(at 387.35 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "5f0d6fe5-4dab-48cb-bd19-2ab5d87ad1c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 368.3 85.09 0)
+			(at 387.35 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3237,106 +3538,18 @@
 			)
 		)
 	)
-	(global_label "SW_3"
+	(global_label "SW_7"
 		(shape input)
-		(at 215.9 102.87 180)
+		(at 320.04 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "68bfab5f-816f-46e2-90ee-76af2fb00bfa")
+		(uuid "6713f939-0fee-4a6d-b4fa-4b53675dea7d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.9 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_4"
-		(shape input)
-		(at 215.9 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "71ec737f-1d57-4f9c-9a2d-218bd20d6d72")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.9 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CS_2"
-		(shape input)
-		(at 186.69 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "76f31aa1-f7d7-455c-9f69-c69a3dad6783")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.69 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_2"
-		(shape input)
-		(at 168.91 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "79c621a4-2837-4c46-a035-47335de21118")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 168.91 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CS_1"
-		(shape input)
-		(at 344.17 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "920147f5-d4bd-41d5-bf62-9ac7be7c6be5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 344.17 72.39 0)
+			(at 320.04 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3349,60 +3562,16 @@
 	)
 	(global_label "CS_4"
 		(shape input)
-		(at 393.7 118.11 180)
+		(at 267.97 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "9552935c-3e2a-406c-81f8-b88384810945")
+		(uuid "6da24f73-a55e-4856-bf38-770df15cac53")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 393.7 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_8"
-		(shape input)
-		(at 316.23 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "976cdc84-37e6-4cf8-8da6-f6e424a0b681")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 316.23 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CS_1"
-		(shape input)
-		(at 187.96 69.85 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "98de11d7-e231-44e1-a091-183de439685c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 187.96 69.85 0)
+			(at 267.97 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3415,16 +3584,192 @@
 	)
 	(global_label "CS_2"
 		(shape input)
-		(at 292.1 83.82 180)
+		(at 171.45 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "9d83f18d-0464-4ee3-af6c-f5a603582e18")
+		(uuid "76f31aa1-f7d7-455c-9f69-c69a3dad6783")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 292.1 83.82 0)
+			(at 171.45 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SW_2"
+		(shape input)
+		(at 190.5 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "79c621a4-2837-4c46-a035-47335de21118")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 190.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SW_5"
+		(shape input)
+		(at 267.97 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7cc0756a-b75b-403a-bfb7-c838d096db69")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 267.97 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_1"
+		(shape input)
+		(at 339.09 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7d241816-3676-4dce-93fa-4da285316c9b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.09 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_2"
+		(shape input)
+		(at 215.9 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7fa64f4f-e1ed-4432-9d77-08b4e94852ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.9 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SW_6"
+		(shape input)
+		(at 287.02 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7faae8c1-587c-442d-bae5-28853d824eb9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 287.02 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_1"
+		(shape input)
+		(at 234.95 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "844859b8-6e69-4451-bada-31ed67a7a0d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.95 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_4"
+		(shape input)
+		(at 368.3 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "846a2fe4-f3f2-46ed-bd6b-1704f2534541")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_4"
+		(shape input)
+		(at 215.9 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "938d0b00-f660-407a-b9ae-17e75043b238")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 215.9 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3437,16 +3782,38 @@
 	)
 	(global_label "SW_8"
 		(shape input)
-		(at 318.77 119.38 180)
+		(at 339.09 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "9ddd1ba5-496d-41e8-9cf2-c21008ac68fe")
+		(uuid "976cdc84-37e6-4cf8-8da6-f6e424a0b681")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 318.77 119.38 0)
+			(at 339.09 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_1"
+		(shape input)
+		(at 190.5 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98de11d7-e231-44e1-a091-183de439685c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 190.5 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3479,62 +3846,18 @@
 			)
 		)
 	)
-	(global_label "CS_2"
-		(shape input)
-		(at 391.16 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a26fcbec-7ec9-4516-9928-c03bd9e9cf47")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 391.16 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "CS_1"
 		(shape input)
-		(at 238.76 68.58 180)
+		(at 287.02 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "a5c6db8a-fe14-4a3e-84a0-5c9f743387c7")
+		(uuid "a2ed02d5-6392-46bb-9b0e-6891101f5085")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.76 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CS_2"
-		(shape input)
-		(at 237.49 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a9269b05-0fed-4176-853b-9fd34b4e362c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 237.49 83.82 0)
+			(at 287.02 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,40 +3938,18 @@
 			)
 		)
 	)
-	(global_label "CS_3"
+	(global_label "SW_1"
 		(shape input)
-		(at 346.71 106.68 180)
+		(at 171.45 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "bef874a0-bf07-435e-9e36-ee62fc1a402d")
+		(uuid "b7ef3c37-90ef-407e-948b-d215b1069e66")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 346.71 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_2"
-		(shape input)
-		(at 171.45 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c9615ef8-57c7-45f6-98c6-d7809dfab352")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.45 119.38 0)
+			(at 171.45 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3661,16 +3962,38 @@
 	)
 	(global_label "CS_3"
 		(shape input)
-		(at 295.91 102.87 180)
+		(at 387.35 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "cd4050d0-eb4c-4566-86b8-35f95fd2843f")
+		(uuid "bf710516-9817-47e3-aaa3-cc8c89c31c05")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 295.91 102.87 0)
+			(at 387.35 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SW_9"
+		(shape input)
+		(at 368.3 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c52b080d-16cb-4149-b34e-396a403f9cfe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3727,18 +4050,84 @@
 			)
 		)
 	)
-	(global_label "CS_4"
+	(global_label "CS_3"
 		(shape input)
-		(at 189.23 119.38 180)
+		(at 234.95 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
+		)
+		(uuid "cf999426-99c8-44e5-8016-0225d29c6528")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.95 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SW_4"
+		(shape input)
+		(at 234.95 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d2dbea89-6836-4698-8599-08e48a360c7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.95 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SW_9"
+		(shape input)
+		(at 368.3 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d5f41b2a-d50e-4ec5-bbf7-d593dc925e51")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_4"
+		(shape input)
+		(at 171.45 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
 		(uuid "d8860808-b82a-4d7a-aa62-be0729d9c01e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.23 119.38 0)
+			(at 171.45 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3775,38 +4164,16 @@
 	)
 	(global_label "SW_3"
 		(shape input)
-		(at 213.36 68.58 180)
+		(at 215.9 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "dd9e4b73-fde4-46df-8cb7-c8e09d4b4e24")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CS_1"
-		(shape input)
-		(at 293.37 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ddecd7d9-2dd2-4837-b6fe-866ec490d8e1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 293.37 68.58 0)
+			(at 215.9 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3819,16 +4186,38 @@
 	)
 	(global_label "SW_4"
 		(shape input)
-		(at 213.36 83.82 180)
+		(at 234.95 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "e1162547-716b-4553-9700-3fb119eb4c7e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.36 83.82 0)
+			(at 234.95 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_1"
+		(shape input)
+		(at 387.35 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e378eda0-482e-4986-a6f2-8aa0612e0765")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 387.35 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3861,40 +4250,18 @@
 			)
 		)
 	)
-	(global_label "CS_3"
+	(global_label "CS_2"
 		(shape input)
-		(at 394.97 102.87 180)
+		(at 320.04 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "e5ea545f-2edc-42df-a0fc-65ffd02196ff")
+		(uuid "e5db368c-bb11-4d08-97ce-40bd3b6fbc19")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 394.97 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_9"
-		(shape input)
-		(at 370.84 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ebfb7e22-b4ec-4d34-90ff-a8f0b162eb74")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 370.84 104.14 0)
+			(at 320.04 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3907,16 +4274,38 @@
 	)
 	(global_label "CS_2"
 		(shape input)
-		(at 342.9 87.63 180)
+		(at 368.3 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "edb978ee-2f18-4faa-9890-20e654446f57")
+		(uuid "e8290345-3ae6-44cf-872b-da775dd8e16b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 342.9 87.63 0)
+			(at 368.3 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SW_8"
+		(shape input)
+		(at 339.09 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ed0ee46b-eca4-4e0e-9000-1071d78e2573")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 339.09 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3951,16 +4340,16 @@
 	)
 	(global_label "SW_7"
 		(shape input)
-		(at 316.23 69.85 180)
+		(at 320.04 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "fc835ea4-123c-4472-adf1-b7fc4a3836e2")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 316.23 69.85 0)
+			(at 320.04 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3973,38 +4362,16 @@
 	)
 	(global_label "CS_3"
 		(shape input)
-		(at 190.5 104.14 180)
+		(at 190.5 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ff3c965b-53d4-4c24-ae69-e64ff564fb18")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "SW_10"
-		(shape input)
-		(at 370.84 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ff7381b3-67d7-4a1f-8669-c287654316da")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 370.84 119.38 0)
+			(at 190.5 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4016,8 +4383,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 350.52 121.92 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 281.94 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4025,32 +4393,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "003611d2-a9e5-474e-8266-db4281e42d26")
-		(property "Reference" "J21"
-			(at 349.758 119.126 0)
+		(uuid "07f5e59d-2a12-4f26-b212-c8245319d38f")
+		(property "Reference" "J48"
+			(at 281.94 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 353.06 123.19 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 281.94 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 350.52 121.92 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 281.94 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +4426,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 350.52 121.92 0)
+			(at 281.94 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4071,87 +4436,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 350.52 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1b892d2c-b1d7-4a42-96fe-9d22af9dc476")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 173.99 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "07e49461-d397-476d-8f73-ba9036180086")
-		(property "Reference" "J3"
-			(at 173.228 67.056 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 176.53 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 173.99 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 173.99 69.85 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 281.94 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4162,12 +4448,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "73fc5174-c15a-453b-8f82-bcd874eb782a")
+			(uuid "1b349072-f0e4-4bd0-bd8e-3c4ea32bcf22")
+		)
+		(pin "3"
+			(uuid "d93b44d7-abde-4d06-8a5a-65a1179b18f2")
+		)
+		(pin "2"
+			(uuid "e5946f3c-9611-4bb9-aecf-717ae6ea3009")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J3")
+					(reference "J48")
 					(unit 1)
 				)
 			)
@@ -4267,6 +4559,100 @@
 		)
 	)
 	(symbol
+		(lib_name "C_Small_1")
+		(lib_id "Device:C_Small")
+		(at 53.34 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10a1f186-7ba4-47a4-99f7-433304c5c10c")
+		(property "Reference" "C43"
+			(at 55.88 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 55.88 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 53.34 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 53.34 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C49326686"
+			(at 53.34 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd0b8a23-f090-46ad-94c0-d9da78238e1d")
+		)
+		(pin "2"
+			(uuid "1b3a8924-1fc1-4983-bacf-44abad8c03e9")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 69.85 201.93 0)
 		(unit 1)
@@ -4339,85 +4725,6 @@
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
 					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 300.99 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "193380d8-7ca3-4992-a2a9-941aa5500aa8")
-		(property "Reference" "J18"
-			(at 300.228 100.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 303.53 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 300.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 300.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 300.99 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "728559b1-13fb-4609-9540-c145e5e0c065")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J18")
 					(unit 1)
 				)
 			)
@@ -4843,166 +5150,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 373.38 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "1d29845c-3f59-4cf0-91ce-c3fec80c957d")
-		(property "Reference" "J40"
-			(at 372.618 82.296 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 375.92 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 373.38 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 373.38 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea6e9f04-770f-406c-82f0-20e66c0453fa")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 375.92 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "1f266b32-02e6-4784-9e28-9abcbc974503")
-		(property "Reference" "J41"
-			(at 375.158 101.346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 378.46 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 375.92 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 375.92 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 375.92 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "319c678c-a199-4260-a8db-8bafb0e05358")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 69.85 44.45 0)
+		(lib_id "power:GND")
+		(at 215.9 113.03 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5011,9 +5160,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "24ad859c-fd5f-4de9-a39a-b25e71c9de7c")
-		(property "Reference" "#PWR055"
-			(at 69.85 48.26 0)
+		(uuid "255732b1-81cf-4243-95d3-fd819fefdb32")
+		(property "Reference" "#PWR0111"
+			(at 222.25 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5023,8 +5172,86 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 69.85 39.37 0)
+		(property "Value" "GND"
+			(at 219.71 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cf531de-f71a-44f5-b0e2-4ce0f0a2073f")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 69.85 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25d148f6-fd8e-4f89-9793-d8961bcdb860")
+		(property "Reference" "#PWR0102"
+			(at 69.85 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 69.85 172.466 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5034,7 +5261,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 44.45 0)
+			(at 69.85 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5045,7 +5272,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 44.45 0)
+			(at 69.85 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5055,8 +5282,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 69.85 44.45 0)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 69.85 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5067,41 +5294,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "5e8b4c19-e3c3-4672-ade3-09a65a8e507f")
+			(uuid "de234132-0ae1-457b-8e64-ade99f577278")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "#PWR055")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 218.44 83.82 0)
+		(lib_id "power:GND")
+		(at 320.04 113.03 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "2a417da4-2061-4831-ab62-b86c04aee521")
-		(property "Reference" "J28"
-			(at 217.678 81.026 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 220.98 85.09 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "276aa70a-a899-4720-90b5-a7f58635f46e")
+		(property "Reference" "#PWR0119"
+			(at 326.39 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,11 +5326,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 218.44 83.82 0)
+		(property "Value" "GND"
+			(at 323.85 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5124,7 +5351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 83.82 0)
+			(at 320.04 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5134,8 +5361,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 218.44 83.82 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 320.04 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5146,41 +5373,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "20370f12-d226-4c8d-a952-ea1b8ece3be6")
+			(uuid "6b54f259-762d-493e-818b-22e8cc2f2570")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J28")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 220.98 102.87 0)
+		(lib_id "power:GND")
+		(at 234.95 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "2b53ca5d-c784-45c4-bea2-9260ad60c1c0")
-		(property "Reference" "J29"
-			(at 220.218 100.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 223.52 104.14 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27e6d30e-9f3b-4ba9-98a6-e7a4a0cdecc4")
+		(property "Reference" "#PWR0110"
+			(at 241.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5188,11 +5405,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 220.98 102.87 0)
+		(property "Value" "GND"
+			(at 238.76 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 102.87 0)
+			(at 234.95 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5213,8 +5440,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 220.98 102.87 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 234.95 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5225,12 +5452,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9326c4e0-e6e2-4ddd-bc4c-a5371738f56e")
+			(uuid "5388289f-667c-4db2-933a-a0ce1d977d0a")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J29")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -5330,8 +5557,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 245.11 118.11 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 185.42 111.76 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5339,32 +5567,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "2e9014c4-923b-4964-99d1-b5b8ec67bb6c")
-		(property "Reference" "J13"
-			(at 244.348 115.316 0)
+		(uuid "2d165ab0-1e63-49e9-80b0-66589cff4008")
+		(property "Reference" "J54"
+			(at 185.42 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 247.65 119.38 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 185.42 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 245.11 118.11 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 185.42 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5375,7 +5600,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 118.11 0)
+			(at 185.42 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,8 +5610,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 245.11 118.11 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 185.42 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5397,12 +5622,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "2817a30f-3db7-43ca-9a88-bec0129d870c")
+			(uuid "a1bc35ca-5b80-4faf-a946-6ea7401b8374")
+		)
+		(pin "3"
+			(uuid "85ad31a0-2566-456b-9162-268de79b21bb")
+		)
+		(pin "2"
+			(uuid "6226a553-211a-41b6-ab23-57bf987c62c3")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J13")
+					(reference "J54")
 					(unit 1)
 				)
 			)
@@ -5580,561 +5811,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 193.04 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "3159b73b-b96d-400b-b2f8-f8c87aea329e")
-		(property "Reference" "J5"
-			(at 192.278 67.056 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 195.58 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 193.04 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 193.04 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2b07d16-0a54-4809-942a-7fcd7f8a081b")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 246.38 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "3238f0df-2302-4539-9caf-4368c5259817")
-		(property "Reference" "J14"
-			(at 245.618 100.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 248.92 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 246.38 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 246.38 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ae5d5aa5-0cd7-4c0b-b4b8-772ee25e6c39")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 347.98 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "33a29f10-624d-4fee-a1e8-574b3b697585")
-		(property "Reference" "J19"
-			(at 347.218 84.836 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 350.52 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 347.98 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 347.98 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 347.98 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca623447-e4b1-42a8-9147-3048b34eedda")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 173.99 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "3ba80e1f-59bc-4bb6-b441-476d828f940e")
-		(property "Reference" "J4"
-			(at 173.228 82.296 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 176.53 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 173.99 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 173.99 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fabed3c8-b41a-4254-a394-786a1302518c")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 397.51 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "3c3d7c8b-c843-4bdb-803e-839203f231ea")
-		(property "Reference" "J24"
-			(at 396.748 65.786 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 400.05 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 397.51 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 397.51 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fcb4b97e-a87c-4c6d-a9e3-8b001c51bbf2")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 195.58 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "4148b441-1988-43b0-a7ae-a5151b7300ae")
-		(property "Reference" "J10"
-			(at 194.818 101.346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 198.12 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 195.58 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 195.58 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ab28dabf-ace0-4ea1-80a0-6037d8191550")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 321.31 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "4299b76e-74d2-44a6-889e-ec1fac690825")
-		(property "Reference" "J36"
-			(at 320.548 82.296 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 323.85 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 321.31 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 321.31 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 321.31 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a95d0a73-068c-4103-9220-014dba3b2299")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 69.85 176.53 0)
+		(lib_id "power:GND")
+		(at 190.5 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6143,9 +5821,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "43fc3d59-81c1-4d61-b29c-4634ed1c5502")
-		(property "Reference" "#PWR057"
-			(at 69.85 180.34 0)
+		(uuid "2fd2e121-2b83-4d8c-beb1-29a9d8d10e8e")
+		(property "Reference" "#PWR0108"
+			(at 196.85 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6155,8 +5833,165 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 69.85 171.45 0)
+		(property "Value" "GND"
+			(at 194.31 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.5 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f485fe20-2483-4c12-a65b-247c44295fa2")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 368.3 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3175d615-2146-42ef-b578-e45b91951255")
+		(property "Reference" "#PWR0121"
+			(at 374.65 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 372.11 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 368.3 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3cdd3e0e-4aad-4814-8ed8-ad569b5447bf")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 53.34 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d80fa41-d83b-45db-9615-0ffd36b98cef")
+		(property "Reference" "#PWR0105"
+			(at 53.34 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 204.216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6166,7 +6001,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 176.53 0)
+			(at 53.34 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6177,7 +6012,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 176.53 0)
+			(at 53.34 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6187,8 +6022,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 69.85 176.53 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,20 +6034,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "27569fa2-5e08-4b07-8e3b-8fe1fb9aa9b5")
+			(uuid "cfbf5fbc-6bb5-4f7e-8cd1-98e25b0009ba")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "#PWR057")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 396.24 83.82 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 166.37 73.66 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6220,32 +6056,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "4b84a13e-4622-4683-bb2f-560f8f6fd4d1")
-		(property "Reference" "J23"
-			(at 395.478 81.026 0)
+		(uuid "40e2363b-0e90-4d81-8f93-f6328f6dad51")
+		(property "Reference" "J43"
+			(at 166.37 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 398.78 85.09 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 166.37 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 396.24 83.82 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 166.37 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,7 +6089,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 396.24 83.82 0)
+			(at 166.37 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6266,8 +6099,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 396.24 83.82 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 166.37 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6278,20 +6111,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "6efab8d1-6c4b-4f1c-8795-5bfffd52d803")
+			(uuid "fa077cd9-9ef3-4a9b-86d2-f2330e0e5af5")
+		)
+		(pin "3"
+			(uuid "9fff6ed1-68ca-4c7b-afd1-29a71f1a06a6")
+		)
+		(pin "2"
+			(uuid "cb76323e-96d7-4fdb-b461-ff1a317d8b25")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J23")
+					(reference "J43")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 220.98 118.11 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 229.87 113.03 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6299,32 +6139,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "4c6a32a3-bbc8-49f2-ae3f-d9a37a612d24")
-		(property "Reference" "J30"
-			(at 220.218 115.316 0)
+		(uuid "45b4d32f-f68c-481a-bc8c-39c85c1fd348")
+		(property "Reference" "J56"
+			(at 229.87 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 223.52 119.38 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 229.87 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 220.98 118.11 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 229.87 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6335,7 +6172,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 118.11 0)
+			(at 229.87 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6345,8 +6182,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 220.98 118.11 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 229.87 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6357,20 +6194,106 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c7b0ad9-f17e-44c9-91e5-9ed7e9231487")
+			(uuid "432a8fe0-f27f-4cf5-9268-93b62757bb2c")
+		)
+		(pin "3"
+			(uuid "a93eea3a-3901-4e11-a59e-7e79d5fd2eb7")
+		)
+		(pin "2"
+			(uuid "a425900a-6fbc-4b99-924b-7803df7dad6d")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J30")
+					(reference "J56")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 299.72 118.11 0)
+		(lib_id "power:GND")
+		(at 287.02 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4c76246f-a91c-41e9-9798-3885034b5094")
+		(property "Reference" "#PWR0114"
+			(at 293.37 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 290.83 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 287.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 287.02 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a5713b3-c616-4685-afb7-eea00f9e7cd2")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 281.94 113.03 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6378,32 +6301,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "4f3f2901-0502-4b16-b114-585ccb502f6a")
-		(property "Reference" "J17"
-			(at 298.958 115.316 0)
+		(uuid "50f337cc-5552-4bd9-94ea-b81a3fefc05b")
+		(property "Reference" "J58"
+			(at 281.94 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 302.26 119.38 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 281.94 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 299.72 118.11 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 281.94 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6414,7 +6334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 299.72 118.11 0)
+			(at 281.94 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6424,8 +6344,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 299.72 118.11 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 281.94 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6436,20 +6356,106 @@
 			)
 		)
 		(pin "1"
-			(uuid "0212f12d-803d-44df-a73e-2a9482e04524")
+			(uuid "f8309af8-4355-405a-9d71-a004715f981f")
+		)
+		(pin "3"
+			(uuid "9c906ba2-cc11-469d-af4c-6ace0f8e0672")
+		)
+		(pin "2"
+			(uuid "fc2917bc-0368-435a-86ed-b0ac4eca63b7")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J17")
+					(reference "J58")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 349.25 72.39 0)
+		(lib_id "power:GND")
+		(at 267.97 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5377ba79-b497-4027-9194-1d5ddb1a4172")
+		(property "Reference" "#PWR0115"
+			(at 274.32 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 271.78 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1307a07-efeb-471e-9d1c-4997d75afd74")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 262.89 113.03 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6457,32 +6463,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "576cc4b9-240e-48ec-ae89-50ade941df23")
-		(property "Reference" "J20"
-			(at 348.488 69.596 0)
+		(uuid "53ceb147-bf43-4b4c-ab23-de892ed031fa")
+		(property "Reference" "J57"
+			(at 262.89 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 351.79 73.66 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 262.89 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 349.25 72.39 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6493,7 +6496,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 349.25 72.39 0)
+			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6503,8 +6506,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 349.25 72.39 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 262.89 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6515,12 +6518,259 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b4406af-eb81-4249-979e-977d88d126f8")
+			(uuid "ab7a17f4-6620-4e67-b966-2cf374c9854a")
+		)
+		(pin "3"
+			(uuid "f140f612-958a-4a19-b4bb-18e4c20d9476")
+		)
+		(pin "2"
+			(uuid "da318456-7aa4-4c7b-bd81-b98db12ec3de")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J20")
+					(reference "J57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 314.96 74.93 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "5406af06-73b9-4f49-8ef9-336285c7e953")
+		(property "Reference" "J49"
+			(at 314.96 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 314.96 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 314.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 314.96 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fccf3e8c-4be5-4f19-b1bc-c47e230b32b7")
+		)
+		(pin "3"
+			(uuid "c9f7eae3-bef0-4383-8dbc-0c6fb19c58a2")
+		)
+		(pin "2"
+			(uuid "1f31c828-8e12-4343-971d-5875086db855")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "J49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 287.02 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55fb6342-8c77-42eb-9a2a-59461d7db527")
+		(property "Reference" "#PWR0116"
+			(at 293.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 290.83 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 287.02 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 287.02 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aff3fba0-dec8-45ac-99bd-4de3618f39ae")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 387.35 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5905f5c0-fad3-4a59-8365-5df7c37404bf")
+		(property "Reference" "#PWR0122"
+			(at 393.7 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 391.16 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 387.35 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 387.35 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 387.35 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1e9086d-103a-40ab-85c0-e89d1ad9bc66")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -6683,29 +6933,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 176.53 104.14 0)
+		(lib_id "power:GND")
+		(at 234.95 113.03 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "648c816e-b599-4251-bb2e-d91aec47a682")
-		(property "Reference" "J7"
-			(at 175.768 101.346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 179.07 105.41 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "629f8ecd-6804-4c37-ae26-98735b163dbd")
+		(property "Reference" "#PWR0112"
+			(at 241.3 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,11 +6953,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 176.53 104.14 0)
+		(property "Value" "GND"
+			(at 238.76 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6728,7 +6978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 104.14 0)
+			(at 234.95 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6738,8 +6988,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 176.53 104.14 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 234.95 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6750,20 +7000,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1e81a0c-9011-4e38-ad35-f40962d9686b")
+			(uuid "d70d0c19-516e-42c5-86cd-64f8b827bbc1")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J7")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 270.51 102.87 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 363.22 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6771,32 +7022,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "655fd046-5511-48f9-a353-cfe7ccf597a2")
-		(property "Reference" "J33"
-			(at 269.748 100.076 0)
+		(uuid "67ad1674-e303-41b1-8ceb-3c4be12dab20")
+		(property "Reference" "J51"
+			(at 363.22 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 273.05 104.14 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 363.22 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 270.51 102.87 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 363.22 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6807,7 +7055,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 102.87 0)
+			(at 363.22 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6817,8 +7065,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 270.51 102.87 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 363.22 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6829,20 +7077,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "4bdded84-3a84-4219-b263-e4f46a63f6ac")
+			(uuid "18858fe4-4410-4407-9bd4-16a014671dc1")
+		)
+		(pin "3"
+			(uuid "adc2c963-5638-47d0-9eda-fbee7ae06ccd")
+		)
+		(pin "2"
+			(uuid "1585f3d8-1f73-499d-b292-6049494538cf")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J33")
+					(reference "J51")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 351.79 106.68 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 334.01 113.03 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6850,32 +7105,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "6854f75f-ea21-4383-909f-4e6fcfdcf041")
-		(property "Reference" "J22"
-			(at 351.028 103.886 0)
+		(uuid "688a0c77-d54d-41da-bdd5-824a06554278")
+		(property "Reference" "J60"
+			(at 334.01 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 354.33 107.95 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 334.01 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 351.79 106.68 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 334.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6886,7 +7138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 106.68 0)
+			(at 334.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6896,8 +7148,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 351.79 106.68 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 334.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6908,20 +7160,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "c8da6251-030e-40c8-89d0-a224eaa8f41a")
+			(uuid "734b2324-d539-4568-a652-c275ad152842")
+		)
+		(pin "3"
+			(uuid "ccf205df-e1e6-4ea0-a679-5ba306c475fd")
+		)
+		(pin "2"
+			(uuid "d3668d64-9476-4b6c-b388-59f80d0f7783")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J22")
+					(reference "J60")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 297.18 83.82 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 166.37 111.76 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6929,32 +7188,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "6f2dfa93-cc57-4231-a428-bda053648d9b")
-		(property "Reference" "J15"
-			(at 296.418 81.026 0)
+		(uuid "6f19c871-3191-4884-ae9b-cb19fe9fddbc")
+		(property "Reference" "J53"
+			(at 166.37 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 299.72 85.09 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 166.37 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 297.18 83.82 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6965,7 +7221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 83.82 0)
+			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6975,8 +7231,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 297.18 83.82 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 166.37 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6987,20 +7243,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "0c3d3b74-182d-4738-9b31-735c7ebdf5fa")
+			(uuid "b6a132df-b3c7-436f-b60a-448514e86991")
+		)
+		(pin "3"
+			(uuid "8b4ab19b-da63-40f5-9283-5f6e41d8aeb7")
+		)
+		(pin "2"
+			(uuid "04e762b1-5867-4975-8d4a-58a7186a9bae")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J15")
+					(reference "J53")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 398.78 118.11 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 262.89 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7008,32 +7271,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "721ed013-2417-45bf-81cf-5c95f6fc01b9")
-		(property "Reference" "J25"
-			(at 398.018 115.316 0)
+		(uuid "72ba285c-0cbb-4d3c-b900-24d71ae4b35d")
+		(property "Reference" "J47"
+			(at 262.89 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 401.32 119.38 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 262.89 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 398.78 118.11 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7044,7 +7304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 118.11 0)
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7054,8 +7314,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 398.78 118.11 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 262.89 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7066,12 +7326,101 @@
 			)
 		)
 		(pin "1"
-			(uuid "f3b1315a-d254-4960-a168-ad5c8bae9a78")
+			(uuid "4b0554b7-8ac9-4bca-87e3-04d819f39f9a")
+		)
+		(pin "3"
+			(uuid "c431f719-7ecc-4576-8405-122a85529dd1")
+		)
+		(pin "2"
+			(uuid "eeccc1c3-adc5-4549-8cd2-5c0948839601")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J25")
+					(reference "J47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 363.22 113.03 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "765fd7bb-9096-4bae-a940-e60e97f57fe6")
+		(property "Reference" "J61"
+			(at 363.22 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 363.22 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 363.22 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 363.22 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8966752-d0fd-4177-9770-a554ad3cd9bf")
+		)
+		(pin "3"
+			(uuid "ebf115bd-b7bf-454e-b912-c8237c73c439")
+		)
+		(pin "2"
+			(uuid "865f25e9-1c6e-455e-8fcd-72d7c6053e71")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "J61")
 					(unit 1)
 				)
 			)
@@ -7156,85 +7505,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 242.57 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "804e6981-d888-4943-80ba-a501b25611c2")
-		(property "Reference" "J11"
-			(at 241.808 81.026 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 245.11 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 242.57 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 242.57 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "541e3309-9871-4aec-b8db-9d8195669970")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 69.85 240.03 0)
 		(unit 1)
@@ -7313,29 +7583,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 323.85 104.14 0)
+		(lib_id "power:GND")
+		(at 387.35 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "8ca7c09d-9b49-4abb-8392-8eee1495207b")
-		(property "Reference" "J37"
-			(at 323.088 101.346 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 326.39 105.41 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8413f5cd-8de0-4986-abc1-8de35b7d7173")
+		(property "Reference" "#PWR0124"
+			(at 393.7 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,11 +7603,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 323.85 104.14 0)
+		(property "Value" "GND"
+			(at 391.16 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 387.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7358,7 +7628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 323.85 104.14 0)
+			(at 387.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7368,8 +7638,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 323.85 104.14 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 387.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7380,41 +7650,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "f102016a-c102-4fd5-8a05-2319d9998e8f")
+			(uuid "b823a90d-ebc4-456e-afa8-12e8d821df8b")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J37")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 270.51 118.11 0)
+		(lib_id "power:GND")
+		(at 171.45 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "8e28da3f-75c5-4495-b26a-c0a6cf5b8499")
-		(property "Reference" "J34"
-			(at 269.748 115.316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 273.05 119.38 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87c7ab9a-fd5b-49d1-8a4f-f43e7959d217")
+		(property "Reference" "#PWR0107"
+			(at 177.8 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7422,11 +7682,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 270.51 118.11 0)
+		(property "Value" "GND"
+			(at 175.26 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7437,7 +7707,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 118.11 0)
+			(at 171.45 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7447,8 +7717,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 270.51 118.11 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 171.45 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7459,20 +7729,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "af94f1ea-8b40-43a8-8707-c88bf89aeda8")
+			(uuid "22d48ffe-ff7b-46a5-8166-4352fb4f1961")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J34")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 373.38 69.85 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 210.82 113.03 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7480,32 +7751,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "90001a5b-c9d7-41e7-8666-96239f8a9541")
-		(property "Reference" "J39"
-			(at 372.618 67.056 0)
+		(uuid "8e0abc18-6fdb-4b39-947c-c9e986438a6e")
+		(property "Reference" "J55"
+			(at 210.82 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 375.92 71.12 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 210.82 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 373.38 69.85 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 210.82 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7516,7 +7784,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 69.85 0)
+			(at 210.82 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7526,8 +7794,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 373.38 69.85 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 210.82 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7538,41 +7806,37 @@
 			)
 		)
 		(pin "1"
-			(uuid "c449fb87-c485-4292-b76b-f6fe9e1e2ba1")
+			(uuid "0fba675f-528e-4929-a128-6c5418ada470")
+		)
+		(pin "3"
+			(uuid "71b986c1-19a7-43e7-92e4-4aa03139e3ec")
+		)
+		(pin "2"
+			(uuid "b7e05eff-b971-4983-8f58-877d3ac6d40d")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J39")
+					(reference "J55")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 267.97 68.58 0)
+		(lib_id "power:GND")
+		(at 267.97 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "9a3f5a53-8426-4b22-b62f-e6025e762418")
-		(property "Reference" "J31"
-			(at 267.208 65.786 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 270.51 69.85 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "943cd54c-b8c6-4ba9-a319-a21c68687aba")
+		(property "Reference" "#PWR0113"
+			(at 274.32 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7580,11 +7844,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 267.97 68.58 0)
+		(property "Value" "GND"
+			(at 271.78 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7595,7 +7869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 68.58 0)
+			(at 267.97 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7605,8 +7879,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 267.97 68.58 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7617,12 +7891,89 @@
 			)
 		)
 		(pin "1"
-			(uuid "109dc246-b801-4f7a-8237-0c609e591085")
+			(uuid "e68fc3d9-a47c-4e1c-b409-b2d476da010c")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J31")
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 120.65 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96b28800-77b3-4cd1-b42b-d208b4efba26")
+		(property "Reference" "#PWR0103"
+			(at 120.65 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 120.65 172.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 120.65 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f36943d-9e33-4cba-a680-83f386460ece")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -7630,7 +7981,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 95.25 176.53 0)
+		(at 69.85 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7641,7 +7992,7 @@
 		(fields_autoplaced yes)
 		(uuid "9ab9c42b-308d-40b3-a75f-d3c580534b69")
 		(property "Reference" "#PWR060"
-			(at 95.25 180.34 0)
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7652,7 +8003,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 95.25 171.45 0)
+			(at 69.85 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7662,7 +8013,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 176.53 0)
+			(at 69.85 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7673,7 +8024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 176.53 0)
+			(at 69.85 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7684,7 +8035,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 95.25 176.53 0)
+			(at 69.85 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7701,6 +8052,89 @@
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
 					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 334.01 74.93 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "9f423a85-2556-43dc-8d44-98d55bf88a89")
+		(property "Reference" "J50"
+			(at 334.01 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 334.01 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 334.01 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 334.01 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 334.01 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aab0e611-0e1e-42e1-834f-80f32c2b7c84")
+		)
+		(pin "3"
+			(uuid "d255ff53-e13e-4797-8834-1061781a7013")
+		)
+		(pin "2"
+			(uuid "3b19c4da-5daf-43d4-ad16-f595d5d64532")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "J50")
 					(unit 1)
 				)
 			)
@@ -7800,29 +8234,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 267.97 83.82 0)
+		(lib_id "power:GND")
+		(at 190.5 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a5525fff-11bf-4108-a99e-b8755b66cb95")
-		(property "Reference" "J32"
-			(at 267.208 81.026 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 270.51 85.09 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab517387-017e-4611-81e1-f70ef10d7c92")
+		(property "Reference" "#PWR0106"
+			(at 196.85 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7830,11 +8254,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 267.97 83.82 0)
+		(property "Value" "GND"
+			(at 194.31 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7845,7 +8279,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 267.97 83.82 0)
+			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7855,8 +8289,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 267.97 83.82 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7867,41 +8301,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "f7dfedf3-02c6-409e-a8c7-29aed5916f94")
+			(uuid "8e99838a-f846-4466-929b-247c4055cacd")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J32")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 400.05 102.87 0)
+		(lib_id "power:GND")
+		(at 368.3 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a7a03784-22ae-44ef-8958-c0f3dfb0423f")
-		(property "Reference" "J26"
-			(at 399.288 100.076 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 402.59 104.14 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af444b62-7ad7-41d3-9de9-7b55f9cfb406")
+		(property "Reference" "#PWR0123"
+			(at 374.65 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7909,11 +8333,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 400.05 102.87 0)
+		(property "Value" "GND"
+			(at 372.11 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,7 +8358,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 400.05 102.87 0)
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7934,87 +8368,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 400.05 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0a162d6-ae4b-4e30-97e1-0ce405d3a3ac")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 375.92 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a9755701-a0a5-4ee2-9e8c-af93e0473b9d")
-		(property "Reference" "J42"
-			(at 375.158 116.586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 378.46 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 375.92 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 375.92 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 375.92 119.38 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,170 +8380,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "171323e3-fc86-4ad5-8742-53105f4c63b0")
+			(uuid "4e79fe0f-a896-4f0a-a618-a02eee3629bb")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 298.45 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "ac1ee89f-3b3f-4870-89bf-4b0742418694")
-		(property "Reference" "J16"
-			(at 297.688 65.786 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 300.99 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 298.45 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 298.45 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 298.45 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76257bb1-3c9a-4680-a151-87e667a76bee")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 176.53 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "b65f2b33-ed17-4d99-9259-7bc320fd6c27")
-		(property "Reference" "J8"
-			(at 175.768 116.586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 179.07 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 176.53 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 176.53 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 176.53 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3ba2edd-e119-42a1-a4e1-fc5115edd90e")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J8")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -8273,6 +8470,167 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 185.42 73.66 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b889cd2f-2864-4cb0-8de0-11eed49b247c")
+		(property "Reference" "J44"
+			(at 185.42 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 185.42 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8d1aee0-5bee-4d18-984c-387ed48e3e93")
+		)
+		(pin "3"
+			(uuid "9e341ad9-2726-4607-b08a-0f6ac801c6c0")
+		)
+		(pin "2"
+			(uuid "1ab72b1e-5b4f-4cf1-8d18-10f7c189cef2")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "J44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 53.34 177.8 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b9fe76cb-4d64-420d-91c5-652de1a7e963")
+		(property "Reference" "#PWR0104"
+			(at 53.34 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 53.34 173.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 53.34 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57fad7ce-58aa-409d-9406-a6d8a2cfebe2")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 120.65 240.03 0)
 		(unit 1)
@@ -8351,29 +8709,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 194.31 119.38 0)
+		(lib_id "power:VBUS")
+		(at 95.25 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "be3fdeb1-8eee-41b3-af4e-7912906f8a63")
-		(property "Reference" "J9"
-			(at 193.548 116.586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 196.85 120.65 0)
+		(dnp no)
+		(uuid "c3bd36b8-dbe4-484a-b80c-fc18fdea4de5")
+		(property "Reference" "#PWR0101"
+			(at 95.25 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8381,11 +8728,20 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 194.31 119.38 0)
+		(property "Value" "VBUS"
+			(at 95.25 172.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8396,7 +8752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 119.38 0)
+			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8406,8 +8762,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 194.31 119.38 0)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8418,41 +8774,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "5c2b12a0-96d9-483e-aaa8-07ddfc24fe74")
+			(uuid "d1ae0140-2724-4d70-8084-f40ec800ac75")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J9")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 243.84 68.58 0)
+		(lib_id "power:GND")
+		(at 339.09 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c0be049d-77f1-4e20-bc95-b28669e554cb")
-		(property "Reference" "J12"
-			(at 243.078 65.786 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 246.38 69.85 0)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c78f54b7-3a88-4551-b07f-6c65f685eac0")
+		(property "Reference" "#PWR0118"
+			(at 345.44 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8460,11 +8806,21 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 243.84 68.58 0)
+		(property "Value" "GND"
+			(at 342.9 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 339.09 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8475,7 +8831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 68.58 0)
+			(at 339.09 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8485,87 +8841,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 243.84 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d98d68cd-5bcd-49b6-87bf-b67925ad5b30")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 191.77 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "c3462ba2-89f0-417a-8a07-d34c2d55249f")
-		(property "Reference" "J6"
-			(at 191.008 82.296 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 194.31 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 191.77 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 191.77 85.09 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 339.09 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8576,91 +8853,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "16e158ca-f626-4812-9f9b-a02f6901a9e5")
+			(uuid "75ee59f3-012e-4d78-84fc-5e4a22a8b63b")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 323.85 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "ce81fe7d-a38d-4ef0-9edd-e7938c3df760")
-		(property "Reference" "J38"
-			(at 323.088 116.586 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 326.39 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 323.85 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 323.85 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 323.85 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e07b4f07-dfc3-4ece-a853-626c94b87007")
-		)
-		(instances
-			(project "LIGHTING PANEL PCB"
-				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J38")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -8760,6 +8958,168 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 171.45 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2ea10b7-15f0-42b6-8641-f1a642b34434")
+		(property "Reference" "#PWR063"
+			(at 177.8 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.26 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 171.45 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4da5ea5-a481-43ea-9984-3953aa9e596b")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 314.96 113.03 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "d3f5a15c-6cee-4a2e-9f7f-d356478989c8")
+		(property "Reference" "J59"
+			(at 314.96 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 314.96 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 314.96 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 314.96 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06193f69-7210-4cc1-bc89-c0cd20442d3a")
+		)
+		(pin "3"
+			(uuid "c82e8cdc-0abc-4314-8456-cd8b25ff7d6a")
+		)
+		(pin "2"
+			(uuid "1415d7da-0029-49d6-890f-44ed0c81b742")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "J59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 95.25 189.23 0)
 		(unit 1)
@@ -8853,8 +9213,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 321.31 69.85 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 382.27 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8862,32 +9223,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "d570f84d-7d55-4c12-8c90-b11526d06c0e")
-		(property "Reference" "J35"
-			(at 320.548 67.056 0)
+		(uuid "d619cf98-d473-467b-9080-8688927bb132")
+		(property "Reference" "J52"
+			(at 382.27 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 323.85 71.12 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 382.27 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 321.31 69.85 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8898,7 +9256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 321.31 69.85 0)
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8908,8 +9266,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 321.31 69.85 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 382.27 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8920,20 +9278,26 @@
 			)
 		)
 		(pin "1"
-			(uuid "f4af9e50-8c1d-42ad-8099-8ac9c8fdc6b0")
+			(uuid "dcd91669-bf3b-423a-b3c8-50d3dede8259")
+		)
+		(pin "3"
+			(uuid "7a5341a6-c094-4de5-8d56-56ed0f9a0f21")
+		)
+		(pin "2"
+			(uuid "b24f0d85-d115-46f9-bae2-d5ca0e025f8f")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J35")
+					(reference "J52")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 120.65 176.53 0)
+		(lib_id "power:GND")
+		(at 339.09 113.03 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8942,9 +9306,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dd2e3ec4-49a6-465d-a28f-b03f2d756669")
-		(property "Reference" "#PWR063"
-			(at 120.65 180.34 0)
+		(uuid "d702768d-81e0-45df-b26f-d208de0cfd98")
+		(property "Reference" "#PWR0120"
+			(at 345.44 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8954,18 +9318,19 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 120.65 171.45 0)
+		(property "Value" "GND"
+			(at 342.9 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 176.53 0)
+			(at 339.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8976,7 +9341,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 176.53 0)
+			(at 339.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8986,8 +9351,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 120.65 176.53 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 339.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8998,20 +9363,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd6e41f8-400f-45cd-b9fb-3ab9a1278b51")
+			(uuid "f6044917-05d8-452a-8c54-d8029ed5b3f0")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "#PWR063")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 218.44 68.58 0)
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 210.82 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9019,32 +9385,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
-		(uuid "e40c3c59-2d5d-4a32-a97f-61a987c59557")
-		(property "Reference" "J27"
-			(at 217.678 65.786 0)
+		(uuid "d93e6b57-f926-44f7-9765-d32d99cc4363")
+		(property "Reference" "J45"
+			(at 210.82 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
-			(at 220.98 69.85 0)
-			(hide yes)
+		(property "Value" "Conn_01x03"
+			(at 210.82 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical"
-			(at 218.44 68.58 0)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 210.82 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9055,7 +9418,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 218.44 68.58 0)
+			(at 210.82 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9065,8 +9428,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 218.44 68.58 0)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 210.82 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9077,12 +9440,342 @@
 			)
 		)
 		(pin "1"
-			(uuid "3674ffe8-156e-4a2e-b5ef-1314dcbe9034")
+			(uuid "831d57fc-c11f-4720-904c-f6a0677cd0bf")
+		)
+		(pin "3"
+			(uuid "1b861b37-4931-40a2-8c12-6997c7725d34")
+		)
+		(pin "2"
+			(uuid "3e499f0e-4320-4725-b503-e9a4f9638de7")
 		)
 		(instances
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
-					(reference "J27")
+					(reference "J45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dcd0e90e-04a9-4e3a-bb26-cb9276a5388c")
+		(property "Reference" "#PWR0109"
+			(at 222.25 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 219.71 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da038e7d-f8fc-4aa5-abc3-9a2cd07a8641")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 382.27 113.03 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "e57543ee-b452-4200-ae17-2cb23630f493")
+		(property "Reference" "J62"
+			(at 382.27 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 382.27 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 382.27 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 382.27 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 382.27 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "612c1f74-4b32-423c-84d5-a330ec83c81f")
+		)
+		(pin "3"
+			(uuid "5cdc7b1a-f3c2-46f8-9192-99260a3d9416")
+		)
+		(pin "2"
+			(uuid "40baa41b-a09b-4b16-add3-023f57b693d9")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "J62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 320.04 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eda53fa7-953f-4616-a9c2-c89ce399ccf1")
+		(property "Reference" "#PWR0117"
+			(at 326.39 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 323.85 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 320.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 320.04 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "886568ed-1056-41c2-a0c1-3f702c0f83dd")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 229.87 74.93 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "f0bbf3e4-37c0-404b-9cfb-71b4753b7792")
+		(property "Reference" "J46"
+			(at 229.87 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 229.87 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical"
+			(at 229.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 229.87 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eeee6a77-2ec0-480d-89f4-69fe29ab7128")
+		)
+		(pin "3"
+			(uuid "e21545d6-091c-4f7b-98b3-d42a053eb8a2")
+		)
+		(pin "2"
+			(uuid "b5dad137-765b-4b75-b90b-6703ee44b6be")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "J46")
 					(unit 1)
 				)
 			)
@@ -9254,6 +9947,83 @@
 			(project "LIGHTING PANEL PCB"
 				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
 					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 69.85 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f74cf4e6-265f-40bc-af2b-484e863ab80d")
+		(property "Reference" "#PWR055"
+			(at 69.85 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 69.85 40.386 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 69.85 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96b66aa6-ded0-4e4d-9d36-4d9ecf56b600")
+		)
+		(instances
+			(project "LIGHTING PANEL PCB"
+				(path "/9bc23fea-9662-4b15-9407-d0526d709a31/6f8502a9-381c-498e-8128-c6f2f0d9899b"
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
